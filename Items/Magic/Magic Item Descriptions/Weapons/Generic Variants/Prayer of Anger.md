@@ -8,3 +8,10 @@ You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon
 *The sword was inscribed with the holy symbol of Tempus, god of battle.*
 
 ---
+
+*Magic of Faerun 3e p.143*
+# Prayer of Anger
+This +2 greatsword is inscribed with the holy symbol of Tempus. Its bearer is immune to fear effects, and if the character has the ability to rage, each rage lasts 1 round longer than normal.  
+*Caster Level:* 8th; *Prerequisites:* Craft Magic Arms and Armor, remove fear; *Market Price:* 14,350 gp; *Cost to Create:* 7,350 gp + 560 XP.
+
+---

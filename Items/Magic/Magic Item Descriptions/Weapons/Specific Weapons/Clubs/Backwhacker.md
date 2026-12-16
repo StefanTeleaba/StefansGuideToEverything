@@ -17,8 +17,7 @@ When you use the *Knock Out* option of your *Cunning Strike* feature, its cost i
 
 ---
 
-*Baldur's Gate*
-
+*Baldur's Gate*  
 *Most thieves favor bladed weapons when striking from the shadows, but not all. Whether due to religious convictions, personal preference, or anti-establishment tendencies, some thieves prefer to backstab their enemies with a blunt instrument.*
 
 ---

@@ -9,6 +9,12 @@
 ***Ammunition.*** You can use a weapon that has the Ammunition property to make a ranged attack only if you have ammunition to fire from it. The type of ammunition required is specified with the weapon's range. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (round down) you used in the fight; the rest is lost.  
 ***Heavy.*** You have Disadvantage on attack rolls with a Heavy weapon if it's a Melee weapon and your Strength score isn't at least 13 or if it's a Ranged weapon and your Dexterity score isn't at least 13.  
 ***Two-Handed.*** A Two-Handed weapon requires two hands when you attack with it.  
-***Mastery: Slow.*** If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn't exceed 10 feet.
+
+You can unlock one of the following mastery properties for this weapon each time you select it for your Weapon Mastery feature:  
+***Mastery: Critical.*** When you score a Critical Hit with this weapon, it deals two additional dice of damage.  
+***Mastery: Range.*** The range of this weapon increases to 225/900.  
+***Mastery: Slow.*** If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn't exceed 10 feet.  
+***Mastery: Strong-Draw.*** You have Disadvantage on attack rolls with a Strong-Draw weapon unless your Strength is 13 or higher. You add both your Strength and Dexterity modifiers to damage with a Strong-Draw weapon.  
+***Mastery: Weapon Focus.*** You gain a +1 bonus to attack and damage rolls made with this weapon.
 
 ---

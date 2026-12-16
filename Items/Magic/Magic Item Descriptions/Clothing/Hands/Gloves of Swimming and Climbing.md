@@ -10,6 +10,8 @@ While wearing these gloves, climbing and swimming don't cost you extra movement,
 *Wondrous Item, Uncommon (Requires Attunement)*  
 While wearing these gloves, climbing and swimming don't cost you extra movement, and you gain a +5 bonus to Strength (Athletics) checks made to climb or swim.
 
+![Gloves of Swimming and Climbing](https://5e.tools/img/items/XDMG/Gloves%20of%20Swimming%20and%20Climbing.webp)
+
 ---
 
 *Dungeon Master's Guide 3.5e p.260*

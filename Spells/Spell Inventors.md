@@ -227,7 +227,10 @@ Sylune's Viper
 
 **Tasha**  
 Tasha's Bubbling Cauldron  
+Tasha's Caustic Brew  
 Tasha's Hideous Laughter  
+Tasha's Mind Whip  
+Tasha's Otherworldly Guise  
 
 **Tenser**  
 Tenser's Floating Disk  

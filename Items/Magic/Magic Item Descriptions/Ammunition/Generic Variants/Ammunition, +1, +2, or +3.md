@@ -4,4 +4,8 @@
 You have a bonus to attack rolls and damage rolls made with this piece of magic ammunition. The bonus is determined by the rarity of the ammunition. Once it hits a target, the ammunition is no longer magical.  
 This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this ammunition are equivalent in value to a potion of the same rarity.
 
+![+1 Ammunition](https://5e.tools/img/items/XDMG/+1%20Ammunition.webp)  
+![+2 Ammunition](https://5e.tools/img/items/XDMG/+2%20Ammunition.webp)  
+![+3 Ammunition](https://5e.tools/img/items/XDMG/+3%20Ammunition.webp)  
+
 ---

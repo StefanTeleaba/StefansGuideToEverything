@@ -25,4 +25,6 @@ You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon
 *Weapon (Any Ammunition or Melee Weapon), Uncommon*  
 This weapon or piece of ammunition is made of adamantine, one of the hardest substances in existence. Whenever this weapon or piece of ammunition hits an object, the hit is a Critical Hit.
 
+![Adamantine Weapon](https://5e.tools/img/items/XDMG/Adamantine%20Weapon.webp)
+
 ---

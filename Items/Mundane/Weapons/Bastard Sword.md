@@ -1,12 +1,16 @@
 *Homebrew 5.5e*
 # Bastard Sword (20 GP)
 *Martial Melee Weapon*  
-**Damage:** 1d8 Slashing  
+**Damage:** 1d8 Piercing or Slashing  
 **Properties:** Versatile (1d10)  
-**Mastery:** Brutal  
+**Mastery:** Sap  
 **Weight:** 4 lb.  
 ***Versatile.*** A Versatile weapon can be used with one or two hands. A damage value in parentheses appears with the property. The weapon deals that damage when used with two hands to make a melee attack.  
-***Mastery: Brutal.*** A Brutal weapon is designed for maximum damage. Brutal weapons score Critical Hits on a natural roll of 19 or 20. If your Critical Range is already increased, instead increase it by 1 point (such as from 19-20 to 18-20). When you score a Critical Hit with a Brutal weapon against a creature, the weapon deals one additional die of damage.
+
+You can unlock one of the following mastery properties for this weapon each time you select it for your Weapon Mastery feature:  
+***Mastery: Critical.*** The Critical Range of this weapon increases by 1 and when you score a Critical Hit, it deals one additional die of damage.  
+***Mastery: Sap.*** If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.  
+***Mastery: Weapon Focus.*** You gain a +1 bonus to attack and damage rolls made with this weapon.
 
 ![Bastard Sword](https://5e.tools/img/items/XPHB/Longsword.webp)
 

@@ -1,9 +1,9 @@
 *Homebrew 5.5e*
 # Stormbringer
-*Weapon (Battleaxe), Legendary*  
+*Weapon (Battleaxe), Legendary (Requires Attunement)*  
 You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon.  
 This weapon deals an additional 1d8 Lightning damage on a Hit.  
-The weapon has 10 charges. While holding the weapon, you can expend one charge to cast *Lightning Bolt* (Level 6, DC 19) or two charges to cast *Chain Lightning* (DC 19) from it. The weapon regains 1d6 + 4 expended charges daily at dawn.
+This weapon has 10 charges. While holding it, you can expend one charge to cast *Lightning Bolt* (Level 6, DC 19) or two charges to cast *Chain Lightning* (DC 19) from it. The weapon regains 1d6 + 4 expended charges daily at dawn.
 
 ---
 

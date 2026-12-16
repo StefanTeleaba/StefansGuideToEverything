@@ -8,6 +8,8 @@ You gain a +5 bonus to attack rolls and damage rolls made with this magic weapon
 
 A creature of Chaotic or Evil Alignment that touches the weapon takes 8d6 Radiant damage and takes the damage again each time it ends its turn holding or carrying the weapon.
 
+Each time you make an attack roll with this magic weapon and hit, you can have it deal Lightning damage instead of Piercing damage.
+
 ---
 
 *Faiths and Pantheons, p.35*

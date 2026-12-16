@@ -11,6 +11,10 @@ You can take a Bonus Action to magically coat the blade with poison. The poison 
 You gain a +2 bonus to attack rolls and damage rolls made with this magic weapon.  
 You can take a Bonus Action to magically coat the blade with poison. The poison remains for 1 minute or until an attack using this weapon hits a creature. That creature must succeed on a DC 17 Constitution saving throw or take 6d6 Poison damage and have the Poisoned condition for 1 minute. The weapon can't be used this way again until the next dawn.
 
+*Weapon (Dagger), Legendary*  
+You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon.  
+You can take a Bonus Action to magically coat the blade with poison. The poison remains for 1 minute or until an attack using this weapon hits a creature. That creature must succeed on a DC 19 Constitution saving throw or take 8d6 Poison damage and have the Poisoned condition for 1 minute. This damage ignores Resistance to Poison damage. The weapon can't be used this way again until the next dawn.
+
 ---
 
 *Dungeon Master's Guide 5.5e p.245*

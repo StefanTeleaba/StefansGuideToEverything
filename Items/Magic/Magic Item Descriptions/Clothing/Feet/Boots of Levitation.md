@@ -3,6 +3,8 @@
 *Wondrous Item, Rare (Requires Attunement)*  
 While you wear these boots, you can cast *Levitate* on yourself.
 
+![Boots of Levitation](https://5e.tools/img/items/XDMG/Boots%20of%20Levitation.webp)
+
 ---
 
 *Dungeon Master's Guide 3.5e p.250*

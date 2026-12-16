@@ -9,8 +9,8 @@
 
 You breathe forth a spray of acidic droplets. Each creature in a 30-foot Cone originating from you makes a Dexterity saving throw, taking 8d6 Acid damage on a failed save or half as much damage on a successful one.
 
-***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 3.
-
+When you cast this spell using a higher-level spell slot, choose one of the following effects for each slot level above the level of the spell:  
+***Using a Higher-Level Spell Slot.*** The damage increases by 2d6 for each spell slot level above 3.  
 ***Using a Higher-Level Spell Slot.*** The Cone's length increases by 10 feet for each spell slot level above 3.
 
 ---

@@ -1,60 +1,60 @@
 *Homebrew 5.5e*
 # Haki
-Your experience on the battlefield has refined your fighting techniques. You learn maneuvers that are fueled by special dice called Haki Dice.
-
-## Level 3: Haki
-***Maneuvers.*** Many maneuvers enhance an attack in some way. You can use only one maneuver per attack.  
-***Haki Dice.*** You have four Haki Dice, which are d8s. A Haki Die is expended when you use it. You regain all expended Haki Dice when you finish a Short or Long Rest. You gain an additional Haki Die when you reach levels 7 (five dice total) and 15 (six dice total).
-***Saving Throws.*** If a maneuver requires a saving throw, the DC equals 8 plus your Strength or Dexterity modifier (your choice) and Proficiency Bonus.
-
-## Level 10: Improved Haki
-Your Haki Die becomes a d10.
-
-## Level 15: Relentless
-Once per turn, when you use a maneuver, you can roll 1d8 and use the number rolled instead of expending a Haki Die.
-
-## Level 18: Ultimate Combat Haki
-Your Haki Die becomes a d12.
+Haki is a mysterious power that allows individuals to harness their own spiritual energy for various superhuman feats. As this energy manifests from willpower, it is theoretically accessible to all living creatures in the world; the vast majority, however, are unable to use it, either because they are unaware of its existence or due to lack of adequate training to achieve mastery.  
+*"Haki" is a power that lies dormant in all the world's creatures... "Presence", "fighting spirit" and "intimidation"... It is not different from the things that humans can naturally sense such as these... 'The act of not doubting'. That is strength!*
 
 ---
 
-**Observation Haki**  
-***Parry.*** When a creature hits you with an attack, you can take a Reaction to add one Haki Die to your Armor Class, potentially causing the attack to miss you. You gain this bonus to your AC against attacks until the start of your next turn.  
-***Perceptive.*** You gain Proficiency in the Insight, Investigation, and Perception skills.  
-***Precision Attack.*** When you miss with an attack roll, you can expend one Haki Die, roll that die, and add it to the attack roll, potentially causing the attack to hit.  
-***Tactical Assessment.*** When you make an Intelligence (Investigation) check, a Wisdom (Insight or Perception) check or an Initiative roll, you can expend one Haki Die and add that die to the roll.
+## Level 1: Haki
+Your spiritual energy awakens. You gain the following benefits.  
+***Haki Die.*** You have a Haki Die which is a D6. The die becomes a D8 at level 5, a D10 at level 11, and a D12 at level 17.  
+**Observation Haki, Basic**  
+    ***Perceptive.*** You gain Proficiency in the Insight and Perception skills. At level 11 you gain Expertise in them.  
+**Observation Haki, Advanced**  
+    ***Future Vision.*** You have Advantage on Initiative rolls and can give yourself a bonus to the roll equal to your Wisdom modifier.  
+**Conqueror's Haki, Basic**  
+    ***Pressure.*** You gain Proficiency in the Intimidation skill. At level 11 you gain Expertise in it.
 
-**Advanced Observation Haki**  
-***Blindsight.*** You have *Blindsight* with a range equal to 10 feet times your Proficiency Bonus.  
-***Danger Sense.*** You gain an uncanny sense of when things aren't as they should be, giving you an edge when you dodge perils. You have Advantage on Dexterity saving throws unless you have the Incapacitated condition.  
-***Feral Instinct.*** Your instincts are so honed that you have Advantage on Initiative rolls.  
-***Future Sight.*** You have a limited ability to see into the immediate future. You have Advantage on D20 Tests, and other creatures have Disadvantage on attack rolls against you.  
-***Observant.*** You now have Expertise in the Insight, Investigation, and Perception skills.  
-***Sense Thoughts.*** You sense the presence of thoughts within 30 feet of yourself that belong to creatures that know languages or are telepathic. You don't read the thoughts, but you know that a thinking creature is present.  
+## Level 1: Fighting Spirit
+When you roll Initiative, or as a Bonus Action you can unleash your fighting spirit for 1 minute or until you lose Concentration, during which you gain the following benefits:  
+**Armament Haki, Basic**   
+    ***Hardening.***  
+        - While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers.  
+        - You have Resistance to Bludgeoning, Piercing, and Slashing damage.  
+    ***Imbuement.***  
+        - Whenever you deal damage with either a weapon or an Unarmed Strike, it can deal your choice of Force damage or its normal damage type.  
+        - When you hit a target with either a weapon or an Unarmed Strike, you can deal extra damage equal to one roll of your Haki Die.  
+**Armament Haki, Advanced**  
+    ***Emission.***  
+        - When you make an attack with either a weapon or an Unarmed Strike, your reach is 5 feet greater than normal, as energy extends from you. This bonus increases to 10 feet at level 9, and to 15 feet at level 17.  
+        - When you hit a target with either a weapon or an Unarmed Strike, you can push it straight away from yourself a number of feet equal to 5 times your proficiency bonus.  
+    ***Internal Destruction.***  
+        - When you hit a target with either a weapon or an Unarmed Strike, you can ignore Resistance to Bludgeoning, Piercing, Slashing, and Force damage.  
+        - When you hit a target with either a weapon or an Unarmed Strike, you can expend one use of Fighting Spirit to deal extra damage equal to three rolls of your Haki Die.  
+**Observation Haki, Basic**  
+    ***Presence Sensing.***  
+        - You can sense the aura of creatures within 30 feet of yourself. The range increases to 60 feet at level 9, to 90 feet at level 13, and to 120 feet at level 17.  
+    ***Strength Sensing.***  
+        - As a Bonus Action, you can discern certain strengths and weaknesses of a creature that is within your Presence Sensing range. You know that creature's CR and total levels.  
+    ***Emotion Sensing.***  
+        - As an Action, target one creature you can see within the range of your Presence Sensing. You learn what is most on the target's mind right now. As an Action on your next turn, you can try to probe deeper into the target's mind. If you probe deeper, the target makes a Wisdom saving throw. On a failed save, you discern the target's reasoning, emotions, and something that looms large in its mind (such as a worry, love, or hate). On a successful save, the spell ends.  
+    ***Intent Sensing.***  
+        - When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can't use this feature if you have the Incapacitated condition.  
+**Observation Haki, Advanced**  
+    ***Future Vision.***  
+        - No attack roll can have Advantage against you unless you have the Incapacitated condition.  
+        - When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attack's damage against you (round down).  
+**Conqueror's Haki, Basic**  
+    ***Incapacitation.***  
+        - As a Bonus Action, you can strike terror into others. Each creature of your choice in a 30-foot Emanation originating from you must make a Wisdom saving throw (DC 8 plus your Charisma modifier and Proficiency Bonus). On a failed save, a creature has the Frightened condition for 1 minute. At the end of each of the Frightened creature's turns, the creature repeats the save, ending the effect on itself on a success. If the creature's Hit Dice or total level is lower or equal to your Proficiency bonus, it has the Unconscious condition instead. Once you use this feature, you can't use it again until you finish a Long Rest unless you expend a use of your Fighting Spirit (no action required) to restore your use of it.  
+**Conqueror's Haki, Advanced**  
+    ***Infusion.***  
+        - When you hit a target with either a weapon or an Unarmed Strike, you can treat Immunity to Bludgeoning, Piercing, Slashing, and Force damage as Resistance and the target is unable to regain Hit Points until the end of your next turn.  
+    ***Observation Killing.***  
+        - You can't be targeted by Divination spells or perceived through magical scrying sensors. You are also unaffected by anything that would sense your emotions or alignment, read your thoughts, or magically detect your location, and no spell - not even *Wish* - can gather information about you, observe you remotely, or control your mind.  
+    ***Unshakeable Will.***  
+        - Your willpower can keep you fighting despite grievous wounds. If you drop to 0 Hit Points and don't die outright, you can make a DC 10 Constitution saving throw. If you succeed, your Hit Points instead change to a number equal to twice your level. Each time you use this feature after the first, the DC increases by 5. When you finish a Short or Long Rest, the DC resets to 10.
 
----
-
-**Armament Haki**  
-***Enhanced Attack.*** When you hit a creature with an attack roll using a weapon or an Unarmed Strike, you can expend one Haki Die and add the die to the attack's damage roll.
-***Harden.*** When another creature damages you with a melee attack roll, you can take a Reaction and expend one Haki Die to reduce the damage by the number you roll on your Haki Die plus your Strength or Dexterity modifier (your choice).  
-
-**Advanced Armament Haki**  
-***Empowered Strikes.*** Whenever you deal damage with either a weapon or an Unarmed Strike, it can deal your choice of Force damage or its normal damage type.  
-***Forceful Strikes.*** When you hit a target with an attack roll using a weapon or an Unarmed Strike, you can expend one Haki Die to deal additional damage. The target takes additional damage equal to two rolls of your Haki Die plus your level. 
-***Improved Harden.*** When you take damage, you can take a Reaction and expend one Haki Die to reduce the damage by the number you roll on your Haki Die plus your Strength or Dexterity modifier (your choice) and level.  
-***Reach.*** When you make an attack with either a weapon or an Unarmed Strike, your reach is 5 feet greater than normal, as haki extends from you.  
-***Unarmored Defense.*** While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit.  
-
----
-
-**Conqueror's Haki**  
-***Commanding Presence.*** You gain Proficiency in the Intimidation, Performance, and Persuasion skills. When you make a Charisma (Intimidation, Performance, or Persuasion) check, you can expend one Haki Die and add that die to the roll.  
-***Intimidating Presence.*** As an Action, you can expend one Haki Die to overpower others with your will. Each creature of your choice in an Emanation originating from you must make a Wisdom saving throw. On a failed save, a creature has the *Stunned* condition for 1 minute. At the end of each of the Stunned creature's turns, the creature repeats the save, ending the effect on itself on a success.  
-The size of the Emanation equals 10 feet times your Proficiency Bonus.
-
-**Advanced Conqueror's Haki**  
-***Observation Killing.*** You can't be targeted by Divination spells or perceived through magical scrying sensors. You are also unaffected by anything that would sense your emotions or alignment, read your thoughts, or magically detect your location, and no spell - not even *Wish* - can gather information about you, observe you remotely, or control your mind.  
-***Overpowering Presence.*** If a target fails its saving throw against your Intimidating Presence and it has Hit Points equal to twice your level or fewer, it has the *Unconscious* condition instead of the *Stunned* condition.  
-***Unshakeable Will.*** Your willpower can keep you fighting despite grievous wounds. If you drop to 0 Hit Points and don't die outright, you can make a DC 10 Constitution saving throw. If you succeed, your Hit Points instead change to a number equal to twice your level. Each time you use this feature after the first, the DC increases by 5. When you finish a Short or Long Rest, the DC resets to 10.
+You can use this feature a number of times equal to your Proficiency Bonus. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest. Starting at level 11, when you roll Initiative, you can regain one expended use of Fighting Spirit.
 
 ---

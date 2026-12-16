@@ -1,7 +1,7 @@
 *Homebrew 5.5e*
 # Boots of Tremorsense
 *Wondrous Item, Uncommon*  
-While wearing these boots, you have Tremorsense out to 10 feet. If you already have Tremorsense, wearing the boots increases its range by 10 feet.
+While wearing these boots, you have Tremorsense out to 60 feet. If you already have Tremorsense, wearing the boots increases its range by 60 feet.
 
 ---
 
