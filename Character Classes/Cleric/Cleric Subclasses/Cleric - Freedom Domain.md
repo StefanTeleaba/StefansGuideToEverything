@@ -1,3 +1,9 @@
+*Unearthed Arcana: Underdark Options 3*  
+*Published on December 10th, 2026.*
+# Freedom Domain
+
+---
+
 *Unearthed Arcana: Underdark Options 2*  
 *Published on September 10th, 2026*
 # Freedom Domain

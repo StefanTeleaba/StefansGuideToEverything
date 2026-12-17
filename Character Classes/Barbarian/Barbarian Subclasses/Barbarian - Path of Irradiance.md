@@ -1,3 +1,11 @@
+*Unearthed Arcana: Underdark Options 3 5.5e*  
+*Published on December 10th, 2026.*
+# Path of Irradiance
+
+[...]
+
+---
+
 *Unearthed Arcana: Underdark Options 5.5e*  
 *Published on August 20th 2026.*
 # Path of Unlight

@@ -11,10 +11,12 @@
 ***Two-Handed.*** A Two-Handed weapon requires two hands when you attack with it.  
 
 You can unlock one of the following mastery properties for this weapon each time you select it for your Weapon Mastery feature:  
-***Mastery: Critical.*** When you score a Critical Hit with this weapon, it deals two additional dice of damage.  
-***Mastery: Range.*** The range of this weapon increases to 225/900.  
+***Mastery: Push.*** If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller.  
+***Mastery: Sap.*** If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.  
 ***Mastery: Slow.*** If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn't exceed 10 feet.  
-***Mastery: Strong-Draw.*** You have Disadvantage on attack rolls with a Strong-Draw weapon unless your Strength is 13 or higher. You add both your Strength and Dexterity modifiers to damage with a Strong-Draw weapon.  
-***Mastery: Weapon Focus.*** You gain a +1 bonus to attack and damage rolls made with this weapon.
+***Mastery: Critical.*** When you score a Critical Hit with this weapon, it deals one additional die of damage.  
+***Mastery: Increased Range.*** The Range of this weapon increases by 50%.  
+***Mastery: Strong-Draw.*** You can add both your Strength and Dexterity modifiers to damage rolls made with this weapon. You have Disadvantage on attack rolls unless both your Strength and Dexterity scores aren't at least 13.  
+***Mastery: Weapon Focus.*** You gain a +1 bonus to damage rolls made with this weapon.
 
 ---

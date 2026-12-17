@@ -11,9 +11,9 @@
 
 You can unlock one of the following mastery properties for this weapon each time you select it for your Weapon Mastery feature:  
 ***Mastery: Cleave.*** If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn.  
-***Mastery: Critical.*** The Critical Range of this weapon increases by 2.  
-***Mastery: Vex.*** If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn.  
-***Mastery: Weapon Focus.*** You gain a +1 bonus to attack and damage rolls made with this weapon.
+***Mastery: Vex.*** If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn.
+***Mastery: Critical.*** The Critical Range of this weapon increases by 1.  
+***Mastery: Weapon Focus (Repeatable).*** You gain a +1 bonus to damage rolls made with this weapon.  
 
 ---
 

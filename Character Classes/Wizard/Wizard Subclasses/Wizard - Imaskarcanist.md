@@ -1,3 +1,9 @@
+*Unearthed Arcana: Underdark Options 3*  
+*Published on December 10th, 2026.*
+# Circle of Spores
+
+---
+
 *Unearthed Arcana: Underdark Options 5.5e*  
 *Published on August 20th 2026.*
 # Imaskarcanist

@@ -10,10 +10,11 @@
 ***Thrown.*** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.  
 
 You can unlock one of the following mastery properties for this weapon each time you select it for your Weapon Mastery feature:  
-***Mastery: Critical.*** The Critical Range of this weapon increases by 1.  
 ***Mastery: Nick.*** When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.  
 ***Mastery: Vex.*** If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn.  
-***Mastery: Weapon Focus (Repeatable).*** You gain a +1 bonus to attack and damage rolls made with this weapon.
+***Mastery: Critical.*** The Critical Range of this weapon increases by 1.  
+***Mastery: Increased Range.*** The Range of this weapon increases by 50%.  
+***Mastery: Weapon Focus (Repeatable).*** You gain a +1 bonus to damage rolls made with this weapon.
 
 ---
 
